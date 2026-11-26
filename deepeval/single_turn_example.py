@@ -28,10 +28,11 @@ def test_correctness():
         model=ollama_model,
         threshold=0.5,
     )
+    
     test_case = LLMTestCase(
         input="I have a persistent cough and fever. Should I be worried?",
         # Replace this with the actual output from your LLM application
-        actual_output="A persistent cough and fever could be a viral infection or something more serious. See a doctor if symptoms worsen or don't improve in a few days.",
+        actual_output="A persistent cough and fever could be caused by a viral infection or more serious conditions such as pneumonia or COVID-19. Seek medical care if symptoms worsen, last more than a few days, or include difficulty breathing, chest pain, or other concerning symptoms.",
         expected_output="A persistent cough and fever could indicate a range of illnesses, from a mild viral infection to more serious conditions like pneumonia or COVID-19. You should seek medical attention if your symptoms worsen, persist for more than a few days, or are accompanied by difficulty breathing, chest pain, or other concerning signs."
     )
     test_case2 = LLMTestCase(
@@ -42,4 +43,5 @@ def test_correctness():
         )
 
 
+    assert_test(test_case, [correctness_metric])
     assert_test(test_case2, [correctness_metric])
