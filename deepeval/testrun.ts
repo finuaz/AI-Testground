@@ -18,9 +18,13 @@ async function runEvaluation() {
 
   // Run an evaluation
   await evaluate({
-    llmTestCases: dataset.testCases as LLMTestCase[],
+    llmTestCases: dataset.testCases as InstanceType<typeof LLMTestCase>[],
     metricCollection: "YOUR-METRIC-COLLECTION-NAME",
   });
 }
 
 runEvaluation().catch(console.error);
+
+function llmApp(input: any) {
+  throw new Error("Function not implemented.");
+}
