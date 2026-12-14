@@ -122,10 +122,8 @@ The project serves both as a learning platform and a reusable QA framework for A
 AI-Testground/
 │
 ├── tests/                  # Playwright automated tests
-├── models/                 # Model-related resources
-├── performance/            # k6 performance tests
+|    └── performance/       # k6 performance tests
 ├── utils/                  # Shared utilities
-├── docker/                 # Docker configuration
 │
 ├── deepeval/               # LLM evaluation and calibration
 │   ├── test_metric_calibration.py
