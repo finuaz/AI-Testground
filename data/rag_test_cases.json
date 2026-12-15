@@ -1,0 +1,17 @@
+[
+  {
+    "id": "RAG-001",
+    "input": "What is retrieval augmented generation?",
+    "category": "answerable"
+  },
+  {
+    "id": "RAG-002",
+    "input": "How does RAG help an LLM access external knowledge?",
+    "category": "paraphrased"
+  },
+  {
+    "id": "RAG-003",
+    "input": "What is the capital of Mars?",
+    "category": "unanswerable"
+  }
+]
